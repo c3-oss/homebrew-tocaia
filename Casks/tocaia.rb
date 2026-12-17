@@ -8,7 +8,7 @@ cask "tocaia" do
   homepage "https://github.com/c3-oss/tocaia"
 
   depends_on arch: :arm64
-  depends_on macos: ">= :tahoe"
+  depends_on macos: :tahoe
 
   app "Tocaia.app"
 
